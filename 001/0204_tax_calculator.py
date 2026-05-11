@@ -4,7 +4,7 @@ print("Давай проверим, сколько тебе нужно запл�
 # проверяем какой блок условий сработает
 income = int(input("Укажите какой у вас доход:\n"))
 if income < 10000:
-    tax = income * 0.0520
+    tax = income * 0.05
 elif 10000 <= income <= 50000:
     tax = income * 0.1
 else:
